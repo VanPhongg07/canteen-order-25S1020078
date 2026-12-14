@@ -44,6 +44,9 @@ def thanh_toan(tien_khach_dua):
     tong_phai_tra = tong_tien_mon + PHI_DONG_GOI
     if tien_khach_dua < tong_phai_tra:
         return -1
+    for ma_mon, so_luong in gio_hang.items():
+        ds_mon[ma_mon]["con_lai"] -= so_luong
+    gio_hang.clear()
     return tien_khach_dua - tong_phai_tra
 
 
