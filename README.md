@@ -1,7 +1,7 @@
-<<<<<<< HEAD
-Ho va ten: L� V�n Phong  
+
+Ho va ten: Lê Văn Phong
 MSSV: 25S1020078 
-Lop: ...
+Lop: Tin 2A
 =======
 Đặt món căng tin (Canteen Order)
 
@@ -20,4 +20,4 @@ Thêm món vào giỏ hàng (them_vao_gio)
 Xem danh sách món trong giỏ và tạm tính (xem_gio_hang)
 
 Thanh toán và cập nhật số lượng còn lại (thanh_toan)
->>>>>>> 29ae6259dab0c5e297fe5c5e14bde5fb2ad8bffc
+
