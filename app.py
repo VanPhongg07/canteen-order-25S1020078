@@ -23,6 +23,8 @@ def them_vao_gio(ma_mon, so_luong):
 
 
 def xem_gio_hang():
+    if not gio_hang:
+        return 0
     ds_mon = {item["ma"]: item for item in mon}
     tong_tien = 0
     for ma_mon, so_luong in gio_hang.items():
